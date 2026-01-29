@@ -1,0 +1,2 @@
+# SPA fallback: send all routes to index.html for client-side routing (optional for future use)
+/*    /index.html   200

@@ -1,0 +1,22 @@
+.contact {
+  padding: var(--spacing-3xl) var(--spacing-md);
+  background: var(--color-bg);
+}
+
+.container {
+  max-width: var(--max-width-content);
+  margin: 0 auto;
+}
+
+.heading {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin-bottom: var(--spacing-xl);
+  text-align: center;
+  color: var(--color-text);
+}
+
+@media (min-width: 1024px) {
+  .contact {
+    padding: var(--spacing-3xl) var(--spacing-xl);
+  }
+}
